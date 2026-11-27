@@ -1,0 +1,14 @@
+node_modules/
+out/
+dist/
+.DS_Store
+__pycache__/
+*.pyc
+template/public/media/
+template/public/audio/
+template/public/cover/
+template/public/custom/
+*.mp4
+*.mov
+*.wav
+*.mp3
